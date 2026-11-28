@@ -59,4 +59,4 @@ Este proyecto consiste en un programa desarrollado en C# para ayudar a organizar
 
 
 
-[Colocar aquí el enlace público del repositorio]
+
